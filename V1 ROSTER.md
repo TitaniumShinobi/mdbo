@@ -1,6 +1,6 @@
 # MDBO v1 Roster
 
-This is the consolidated definition of v1 for the five Wizards reviewed on December 20, 2026. It is not a release-status report, an assigned version number, or permission to publish. The LIFE Technology Master Roadmap governs priority; each product roadmap governs its own release gate. If a definition changes, reconcile the source roadmap before updating this roster.
+This is the consolidated definition of v1 for the five Wizards reviewed on December 20, 2026. It is not a release-status report, an assigned version number, or permission to publish. The LIFE Technology Master Roadmap governs priority; each product roadmap governs its own release gate. If a definition changes, reconcile the source roadmap before updating this roster. Source paths shown as code refer to maintainer checkouts; they are not public links.
 
 | Wizard | Master Roadmap | Product release gate | Mature Pocketverse body |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ This is the consolidated definition of v1 for the five Wizards reviewed on Decem
 
 **Does not count:** Step 4 is bare drbt self-publication and bootstrap, not the stable release. The `v0.1.1` prerelease and a single marketplace listing are not v1. The roadmap calls Step 7 paid, while the product roster lists drbt at $0. This document does not settle stable-release pricing.
 
-Source: [drbt ROADMAP.md](../drbt/ROADMAP.md), Steps 4 and 6–7.
+Source: [drbt ROADMAP.md](https://github.com/TitaniumShinobi/drbt/blob/main/ROADMAP.md), Steps 4 and 6–7.
 
 ## chronos · Temporal orchestration
 
@@ -28,7 +28,7 @@ Source: [drbt ROADMAP.md](../drbt/ROADMAP.md), Steps 4 and 6–7.
 
 **Does not count:** The private package, a watchdog run, or a private scheduled-action receipt is not public release. The current chronos roadmap puts publication at Step 7; older references to Step 9 do not govern it. Cross-device recovery is not part of this v1 definition.
 
-Sources: [chronos ROADMAP.md](../chronos/ROADMAP.md), Steps 1–7; [CHRONOS.md](../chronos/CHRONOS.md).
+Sources: `../chronos/ROADMAP.md`, Steps 1–7; `../chronos/CHRONOS.md`.
 
 ## Start · Startup, runtime health, and Genesis
 
@@ -38,7 +38,7 @@ Sources: [chronos ROADMAP.md](../chronos/ROADMAP.md), Steps 1–7; [CHRONOS.md](
 
 **Does not count:** A fixture alone, publisher account verification, or a private package without verified publication.
 
-Sources: [Start ROADMAP.md](../start/ROADMAP.md), §2.2 and Step 3; [START.md](../start/START.md).
+Sources: `../start/ROADMAP.md`, §2.2 and Step 3; `../start/START.md`.
 
 ## auth · Authentication and handshakes
 
@@ -48,7 +48,7 @@ Sources: [Start ROADMAP.md](../start/ROADMAP.md), §2.2 and Step 3; [START.md](.
 
 **Does not count:** A source push or a discovery-only run. Step 3 upgrades drbt's publishing connections using already-published auth; it does not block auth's own release. Unfinished future consuming products do not block Step 2 publication.
 
-Sources: [auth ROADMAP.md](../auth/ROADMAP.md), Steps 2–3; [AUTH.md](../auth/AUTH.md), Core.
+Sources: `../auth/ROADMAP.md`, Steps 2–3; `../auth/AUTH.md`, Core.
 
 ## AUTO · Deterministic judge and completionist
 
@@ -58,7 +58,7 @@ Sources: [auth ROADMAP.md](../auth/ROADMAP.md), Steps 2–3; [AUTH.md](../auth/A
 
 **Does not count:** Day 3's “Hello, AUTO” proves direct contact in an existing host, not completion of a real task or public release.
 
-Sources: [AUTO ROADMAP.md](../auto/ROADMAP.md), real-contact and release gates; [AUTO.md](../auto/AUTO.md), Core and Delegation.
+Sources: `../auto/ROADMAP.md`, real-contact and release gates; `../auto/AUTO.md`, Core and Delegation.
 
 ## How the gates fit together
 
